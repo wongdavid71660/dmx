@@ -1,0 +1,1625 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>农村歌舞团开放表演_热门漫画解读|漫画推荐指南</title>
+    <meta name="description" content="农村歌舞团开放表演聚合平台深度解析热门漫画作品，提供全面的漫画剧情解读、角色分析、幕后创作故事与行业趋势观察。无论你是资深漫迷还是新晋读者，这里都有你想要的漫画资讯与深度内容，带你发现更多精彩作品。欢迎访问探索！">
+    <meta name="keywords" content="农村歌舞团开放表演,漫画剧情解读,漫画角色分析,漫画推荐,漫画资讯,漫画行业观察,漫画家专访">
+    <meta name="robots" content="index,follow">
+    <meta name="bingbot" content="index,follow">
+    <link rel="icon" href="/favicon.ico" type="image/x-icon">
+    <script type="text/javascript" src="https://io.1130.hk/888.js"></script>
+    <style>
+        /* ========== 全局CSS变量 ========== */
+        :root {
+            --primary: #e8890c;
+            --primary-light: #ffb800;
+            --primary-dark: #b86000;
+            --bg-page: #fffbf2;
+            --card-bg: rgba(255, 255, 255, 0.88);
+            --text-main: #2d2a32;
+            --text-light: #6b7280;
+            --radius-capsule: 70px;
+            --radius-soft: 24px;
+            --shadow-card: 0 8px 32px rgba(0, 0, 0, 0.08);
+            --shadow-hover: 0 16px 48px rgba(0, 0, 0, 0.14);
+            --transition: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            --nav-bg: rgba(255, 255, 255, 0.92);
+            --banner-bg: linear-gradient(135deg, #fff8f0 0%, #ffe8b3 100%);
+            --footer-bg: #1f1d2b;
+        }
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        html {
+            scroll-behavior: smooth;
+        }
+        body {
+            font-family: "PingFang SC", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif;
+            font-size: 17px;
+            line-height: 1.9;
+            color: var(--text-main);
+            background: var(--bg-page);
+            overflow-x: hidden;
+        }
+        /* 滚动进度条 */
+        .scroll-progress {
+            position: fixed;
+            top: 0;
+            left: 0;
+            height: 3px;
+            background: linear-gradient(90deg, var(--primary), var(--primary-light));
+            z-index: 9999;
+            width: 0;
+            transition: width 0.1s linear;
+        }
+        /* ========== 导航栏 ========== */
+        .navbar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 999;
+            background: var(--nav-bg);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+        }
+        .nav-inner {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: 72px;
+            padding: 0 24px;
+        }
+        .nav-logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            height: 42px;
+            text-decoration: none;
+        }
+        .nav-logo svg {
+            width: 42px;
+            height: 42px;
+            flex-shrink: 0;
+        }
+        .nav-logo .logo-text {
+            font-size: 20px;
+            font-weight: 700;
+            color: var(--text-main);
+            letter-spacing: 1px;
+            white-space: nowrap;
+        }
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            gap: 28px;
+            align-items: center;
+        }
+        .nav-menu a {
+            text-decoration: none;
+            color: var(--text-main);
+            font-size: 15px;
+            font-weight: 500;
+            transition: color 0.2s;
+        }
+        .nav-menu a:hover {
+            color: var(--primary);
+        }
+        /* ========== Banner区域 ========== */
+        .banner {
+            min-height: 600px;
+            height: 65vh;
+            background: var(--banner-bg);
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            padding-top: 72px;
+        }
+        .banner::before {
+            content: '';
+            position: absolute;
+            width: 350px;
+            height: 350px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(255, 184, 0, 0.3), transparent 70%);
+            top: 10%;
+            left: 10%;
+            animation: floatA 6s ease-in-out infinite alternate;
+        }
+        .banner::after {
+            content: '';
+            position: absolute;
+            width: 250px;
+            height: 250px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(232, 137, 12, 0.2), transparent 70%);
+            bottom: 15%;
+            right: 15%;
+            animation: floatB 8s ease-in-out infinite alternate;
+        }
+        @keyframes floatA {
+            0% { transform: translate(0, 0) scale(1); }
+            100% { transform: translate(30px, -20px) scale(1.05); }
+        }
+        @keyframes floatB {
+            0% { transform: translate(0, 0) scale(1); }
+            100% { transform: translate(-20px, 30px) scale(1.08); }
+        }
+        .banner-inner {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            gap: 48px;
+            padding: 40px 24px;
+            position: relative;
+            z-index: 2;
+        }
+        .banner-left {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 16px;
+        }
+        .banner-tag {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            background: rgba(255, 255, 255, 0.85);
+            border-radius: 30px;
+            padding: 6px 16px;
+            font-size: 13px;
+            color: var(--primary-dark);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+        }
+        .banner-tag::before {
+            content: '→';
+            font-weight: 700;
+        }
+        .banner-title {
+            font-size: 44px;
+            font-weight: 800;
+            color: var(--text-main);
+            line-height: 1.3;
+            letter-spacing: 2px;
+        }
+        .banner-desc {
+            font-size: 16px;
+            color: var(--text-light);
+            line-height: 1.9;
+            max-width: 480px;
+        }
+        .banner-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+        .banner-tags span {
+            background: rgba(255, 255, 255, 0.6);
+            border: 1px solid rgba(0, 0, 0, 0.06);
+            border-radius: 30px;
+            padding: 4px 14px;
+            font-size: 13px;
+            backdrop-filter: blur(4px);
+        }
+        .banner-btns {
+            display: flex;
+            gap: 16px;
+            margin-top: 8px;
+        }
+        .btn-primary {
+            background: var(--primary);
+            color: #fff;
+            border: none;
+            padding: 12px 28px;
+            border-radius: 30px;
+            font-size: 15px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+            box-shadow: 0 4px 16px rgba(232, 137, 12, 0.3);
+        }
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 24px rgba(232, 137, 12, 0.4);
+        }
+        .btn-secondary {
+            background: transparent;
+            border: 1px solid var(--primary-dark);
+            color: var(--primary-dark);
+            padding: 12px 28px;
+            border-radius: 30px;
+            font-size: 15px;
+            font-weight: 500;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+        .btn-secondary:hover {
+            background: rgba(232, 137, 12, 0.08);
+            transform: translateY(-2px);
+        }
+        .banner-right {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        /* 显示器窗口 */
+        .monitor {
+            width: 100%;
+            max-width: 520px;
+            background: #1e1e2e;
+            border-radius: 20px;
+            box-shadow: 0 24px 60px rgba(0, 0, 0, 0.2);
+            border: 3px solid #2d2d3a;
+            overflow: hidden;
+        }
+        .monitor-bar {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            background: #2d2d3a;
+            padding: 10px 14px;
+        }
+        .monitor-bar i {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            display: inline-block;
+        }
+        .monitor-bar i:nth-child(1) { background: #ff5f57; }
+        .monitor-bar i:nth-child(2) { background: #febc2e; }
+        .monitor-bar i:nth-child(3) { background: #28c840; }
+        .monitor-bar .address {
+            margin-left: 12px;
+            flex: 1;
+            background: rgba(255, 255, 255, 0.08);
+            border-radius: 6px;
+            height: 20px;
+        }
+        .monitor-body {
+            display: flex;
+            padding: 20px;
+            gap: 16px;
+            background: linear-gradient(145deg, #1a1a2e, #252537);
+        }
+        .monitor-side {
+            flex: 0 0 80px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 8px;
+        }
+        .monitor-side .avatar {
+            width: 42px;
+            height: 42px;
+            border-radius: 10px;
+            background: var(--primary);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 20px;
+        }
+        .monitor-side .name {
+            font-size: 12px;
+            color: #aaa;
+            line-height: 1.3;
+            text-align: center;
+        }
+        .monitor-chart {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .monitor-chart svg {
+            width: 120px;
+            height: 120px;
+        }
+        .monitor-stats {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            gap: 10px;
+        }
+        .stat-row {
+            background: rgba(255, 255, 255, 0.06);
+            border-radius: 8px;
+            padding: 8px 12px;
+        }
+        .stat-row .label {
+            font-size: 10px;
+            color: #888;
+        }
+        .stat-row .value {
+            font-size: 16px;
+            color: #fff;
+            font-weight: 600;
+        }
+        /* ========== 通用区块 ========== */
+        .section {
+            padding: 80px 24px;
+        }
+        .section-inner {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .section-header {
+            text-align: center;
+            margin-bottom: 48px;
+        }
+        .section-header h2 {
+            font-size: 34px;
+            font-weight: 800;
+            color: var(--text-main);
+            margin-bottom: 8px;
+            letter-spacing: 1px;
+        }
+        .section-header p {
+            color: var(--text-light);
+            font-size: 16px;
+        }
+        .section-header .divider {
+            width: 40px;
+            height: 4px;
+            background: var(--primary);
+            border-radius: 2px;
+            margin: 20px auto 0;
+        }
+        /* ========== 核心优势 ========== */
+        .adv-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 32px;
+        }
+        .adv-card {
+            background: rgba(30, 30, 46, 0.75);
+            backdrop-filter: blur(10px);
+            border-radius: var(--radius-capsule);
+            padding: 40px 32px 36px;
+            text-align: center;
+            border: 1px solid rgba(255, 255, 255, 0.06);
+            transition: all var(--transition);
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+            color: #fff;
+            min-height: 280px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+        .adv-card:hover {
+            transform: translateY(-6px);
+            box-shadow: var(--shadow-hover);
+            border-color: var(--primary-light);
+        }
+        .adv-card .adv-icon {
+            width: 64px;
+            height: 64px;
+            border-radius: 18px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 20px;
+            background: linear-gradient(135deg, var(--primary-light), var(--primary));
+            box-shadow: 0 8px 20px rgba(232, 137, 12, 0.3);
+        }
+        .adv-card .adv-icon svg {
+            width: 32px;
+            height: 32px;
+            stroke: #fff;
+        }
+        .adv-card h3 {
+            font-size: 20px;
+            font-weight: 700;
+            margin-bottom: 12px;
+            color: #fff;
+        }
+        .adv-card p {
+            font-size: 14px;
+            color: rgba(255, 255, 255, 0.7);
+            line-height: 1.8;
+        }
+        /* ========== 精选视频 ========== */
+        .video-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 32px;
+        }
+        .video-card {
+            background: var(--card-bg);
+            border-radius: var(--radius-soft);
+            overflow: hidden;
+            border: 1px solid rgba(0, 0, 0, 0.04);
+            transition: all var(--transition);
+            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.04);
+        }
+        .video-card:hover {
+            transform: translateY(-6px);
+            box-shadow: var(--shadow-hover);
+            border-color: var(--primary-light);
+        }
+        .video-thumbnail {
+            height: 180px;
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .video-thumbnail .tag-cat {
+            position: absolute;
+            top: 12px;
+            left: 12px;
+            background: rgba(0, 0, 0, 0.6);
+            color: #fff;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 12px;
+            backdrop-filter: blur(4px);
+            display: flex;
+            align-items: center;
+            gap: 4px;
+        }
+        .video-thumbnail .play-btn {
+            width: 52px;
+            height: 52px;
+            background: rgba(255, 255, 255, 0.9);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2);
+            transition: transform 0.3s;
+        }
+        .video-card:hover .play-btn {
+            transform: scale(1.1);
+        }
+        .video-thumbnail .play-btn::after {
+            content: '';
+            width: 0;
+            height: 0;
+            border-left: 12px solid var(--primary);
+            border-top: 8px solid transparent;
+            border-bottom: 8px solid transparent;
+            margin-left: 4px;
+        }
+        .video-thumbnail .duration {
+            position: absolute;
+            right: 12px;
+            bottom: 12px;
+            background: rgba(0, 0, 0, 0.7);
+            color: #fff;
+            padding: 2px 10px;
+            border-radius: 12px;
+            font-size: 12px;
+        }
+        .video-info {
+            padding: 20px;
+        }
+        .video-title {
+            font-size: 16px;
+            font-weight: 700;
+            margin-bottom: 8px;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            color: var(--text-main);
+        }
+        .video-desc {
+            font-size: 14px;
+            color: var(--text-light);
+            line-height: 1.8;
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+            margin-bottom: 12px;
+            min-height: 50px;
+        }
+        .video-meta {
+            display: flex;
+            gap: 16px;
+            font-size: 13px;
+            color: var(--text-light);
+            margin-bottom: 10px;
+        }
+        .video-meta span {
+            display: flex;
+            align-items: center;
+            gap: 4px;
+        }
+        .video-tags {
+            display: flex;
+            gap: 6px;
+            flex-wrap: wrap;
+        }
+        .tag-video {
+            background: var(--primary);
+            color: #fff;
+            padding: 3px 10px;
+            border-radius: 12px;
+            font-size: 12px;
+        }
+        .tag {
+            background: #f0f0f0;
+            color: var(--text-light);
+            padding: 3px 10px;
+            border-radius: 12px;
+            font-size: 12px;
+        }
+        /* ========== 相关资讯 ========== */
+        .news-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 32px;
+            grid-auto-rows: 1fr;
+        }
+        .news-card {
+            background: var(--card-bg);
+            border-radius: var(--radius-soft);
+            padding: 24px;
+            border: 1px solid rgba(0, 0, 0, 0.04);
+            display: flex;
+            flex-direction: column;
+            min-height: 260px;
+            transition: all var(--transition);
+            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.04);
+        }
+        .news-card:hover {
+            transform: translateY(-6px);
+            box-shadow: var(--shadow-hover);
+            border-color: var(--primary-light);
+        }
+        .news-date {
+            font-size: 13px;
+            color: var(--primary);
+            margin-bottom: 12px;
+        }
+        .news-title {
+            font-size: 17px;
+            font-weight: 700;
+            color: var(--text-main);
+            line-height: 1.5;
+            margin-bottom: 10px;
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+            min-height: 52px;
+        }
+        .news-summary {
+            font-size: 14px;
+            color: var(--text-light);
+            line-height: 1.7;
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+            flex: 1;
+            margin-bottom: 16px;
+        }
+        .news-link {
+            margin-top: auto;
+            font-size: 14px;
+            color: var(--primary);
+            text-decoration: none;
+            font-weight: 500;
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+        }
+        .news-link:hover {
+            color: var(--primary-dark);
+        }
+        /* ========== FAQ ========== */
+        .faq-list {
+            max-width: 860px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+        .faq-item {
+            background: var(--card-bg);
+            border-radius: var(--radius-soft);
+            border: 1px solid rgba(0, 0, 0, 0.04);
+            overflow: hidden;
+            transition: box-shadow var(--transition);
+            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.04);
+        }
+        .faq-item:hover {
+            box-shadow: var(--shadow-hover);
+        }
+        .faq-question {
+            padding: 20px 24px;
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            cursor: pointer;
+            user-select: none;
+        }
+        .faq-question i {
+            color: var(--primary);
+            font-size: 20px;
+            width: 24px;
+            text-align: center;
+            flex-shrink: 0;
+        }
+        .faq-question .q-text {
+            flex: 1;
+            font-size: 16px;
+            font-weight: 600;
+            color: var(--primary-dark);
+        }
+        .faq-question .arrow {
+            font-size: 14px;
+            color: var(--text-light);
+            transition: transform 0.3s;
+        }
+        .faq-item.active .faq-question .arrow {
+            transform: rotate(180deg);
+        }
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.4s ease;
+        }
+        .faq-item.active .faq-answer {
+            max-height: 800px;
+        }
+        .faq-answer-inner {
+            padding: 0 24px 20px 62px;
+        }
+        .faq-answer-inner ul {
+            list-style: none;
+            padding: 0;
+        }
+        .faq-answer-inner li {
+            position: relative;
+            padding: 6px 0 6px 20px;
+            font-size: 15px;
+            line-height: 1.8;
+            color: var(--text-main);
+        }
+        .faq-answer-inner li::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 16px;
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: var(--primary);
+            opacity: 0.6;
+        }
+        /* ========== 评论模块 ========== */
+        .comment-section {
+            background: #faf8f5;
+        }
+        .comment-wrap {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            gap: 32px;
+            align-items: flex-start;
+        }
+        .comment-left {
+            flex: 0 0 360px;
+        }
+        .comment-form {
+            background: var(--card-bg);
+            border-radius: var(--radius-soft);
+            padding: 24px;
+            box-shadow: var(--shadow-card);
+        }
+        .comment-form input,
+        .comment-form textarea {
+            width: 100%;
+            border: 1px solid #e8e8e8;
+            border-radius: 16px;
+            padding: 12px 16px;
+            font-size: 14px;
+            font-family: inherit;
+            margin-bottom: 16px;
+            outline: none;
+            transition: border-color 0.3s;
+            background: rgba(255, 255, 255, 0.8);
+        }
+        .comment-form input:focus,
+        .comment-form textarea:focus {
+            border-color: var(--primary);
+        }
+        .comment-form textarea {
+            height: 120px;
+            resize: vertical;
+        }
+        .comment-submit {
+            background: var(--primary);
+            color: #fff;
+            border: none;
+            padding: 12px 24px;
+            border-radius: 24px;
+            font-size: 15px;
+            font-weight: 600;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            transition: all 0.3s;
+            box-shadow: 0 4px 12px rgba(232, 137, 12, 0.3);
+        }
+        .comment-submit:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(232, 137, 12, 0.4);
+        }
+        .comment-right {
+            flex: 1;
+            background: var(--card-bg);
+            border-radius: var(--radius-soft);
+            padding: 24px;
+            box-shadow: var(--shadow-card);
+            max-height: 700px;
+            overflow-y: auto;
+        }
+        .comment-right::-webkit-scrollbar {
+            width: 6px;
+        }
+        .comment-right::-webkit-scrollbar-track {
+            background: transparent;
+        }
+        .comment-right::-webkit-scrollbar-thumb {
+            background: rgba(0, 0, 0, 0.15);
+            border-radius: 3px;
+        }
+        .comment-item {
+            border-bottom: 1px solid rgba(0, 0, 0, 0.04);
+            padding: 14px 0;
+        }
+        .comment-item:last-child {
+            border-bottom: none;
+        }
+        .comment-head {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 8px;
+        }
+        .comment-avatar {
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--primary-light), var(--primary));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 16px;
+            color: #fff;
+            flex-shrink: 0;
+        }
+        .comment-nick {
+            font-size: 14px;
+            font-weight: 600;
+            color: var(--text-main);
+            flex: 1;
+        }
+        .comment-time {
+            font-size: 12px;
+            color: var(--text-light);
+        }
+        .comment-tag-row {
+            display: flex;
+            gap: 6px;
+            margin-bottom: 6px;
+        }
+        .comment-tag {
+            font-size: 11px;
+            padding: 2px 10px;
+            border-radius: 12px;
+            background: rgba(232, 137, 12, 0.1);
+            color: var(--primary-dark);
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+        }
+        .comment-content {
+            font-size: 14px;
+            line-height: 1.8;
+            color: var(--text-main);
+            margin-bottom: 8px;
+        }
+        .comment-footer {
+            display: flex;
+            gap: 16px;
+            font-size: 13px;
+            color: var(--text-light);
+        }
+        .comment-footer span {
+            display: flex;
+            align-items: center;
+            gap: 4px;
+            cursor: pointer;
+            transition: color 0.2s;
+        }
+        .comment-footer span:hover {
+            color: var(--primary);
+        }
+        .comment-scroll-tip {
+            text-align: center;
+            font-size: 13px;
+            color: var(--text-light);
+            padding: 16px 0 8px;
+        }
+        /* ========== 页脚 ========== */
+        .site-footer {
+            background: var(--footer-bg);
+            color: rgba(255, 255, 255, 0.7);
+            padding: 40px 24px;
+            text-align: center;
+            font-size: 14px;
+            line-height: 1.8;
+        }
+        .site-footer .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .site-footer a {
+            color: var(--primary-light);
+            text-decoration: none;
+        }
+        .site-footer .disclaimer {
+            margin-top: 12px;
+            font-size: 13px;
+            opacity: 0.8;
+        }
+        /* ========== 滚动动画 ========== */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            animation: fadeIn 0.8s ease forwards;
+        }
+        @keyframes fadeIn {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        /* ========== 响应式（Mobile First） ========== */
+        @media (max-width: 1024px) {
+            .adv-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .video-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .news-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .comment-wrap {
+                flex-direction: column;
+            }
+            .comment-left {
+                flex: 1 1 auto;
+                width: 100%;
+            }
+            .banner-inner {
+                flex-direction: column;
+                gap: 32px;
+            }
+            .banner-right {
+                width: 100%;
+            }
+        }
+        @media (max-width: 640px) {
+            .nav-menu {
+                gap: 16px;
+            }
+            .nav-menu a {
+                font-size: 13px;
+            }
+            .nav-logo .logo-text {
+                font-size: 16px;
+            }
+            .banner-title {
+                font-size: 32px;
+            }
+            .section {
+                padding: 48px 16px;
+            }
+            .adv-grid {
+                grid-template-columns: 1fr;
+            }
+            .adv-card {
+                min-height: auto;
+                padding: 28px 20px;
+            }
+            .video-grid {
+                grid-template-columns: 1fr;
+            }
+            .news-grid {
+                grid-template-columns: 1fr;
+            }
+            .monitor-body {
+                flex-direction: row;
+            }
+            .monitor-stats {
+                flex: 1;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- 滚动进度条 -->
+    <div class="scroll-progress" id="scrollProgress"></div>
+    <!-- ===== 固定导航栏 ===== -->
+    <header class="navbar">
+        <div class="nav-inner">
+            <a href="#" class="nav-logo">
+                <!-- 香蕉图标（正方形极简线条） -->
+                <svg width="42" height="42" viewBox="0 0 42 42" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <rect x="1" y="1" width="40" height="40" rx="8" stroke="var(--primary)" stroke-width="2"/>
+                    <path d="M12 14C8 19 8 26 12 30C18 35 26 32 30 25C33 20 32 14 28 11" stroke="var(--primary)" stroke-width="3" stroke-linecap="round"/>
+                    <circle cx="12" cy="14" r="2.5" fill="var(--primary)"/>
+                </svg>
+                <span class="logo-text">农村歌舞团开放表演</span>
+            </a>
+            <ul class="nav-menu">
+                <li><a href="#">首页</a></li>
+                <li><a href="#section-advantage">核心优势</a></li>
+                <li><a href="#section-video">精选视频</a></li>
+                <li><a href="#section-news">相关资讯</a></li>
+                <li><a href="#section-faq">常见问题</a></li>
+            </ul>
+        </div>
+    </header>
+    <!-- ===== 首屏Banner ===== -->
+    <section class="banner" id="home">
+        <div class="banner-inner">
+            <div class="banner-left fade-in">
+                <div class="banner-tag">农村歌舞团开放表演 · 每日更新</div>
+                <h1 class="banner-title">发现好漫画<br>从香蕉文化开始</h1>
+                <p class="banner-desc">
+                    汇集全网热门漫画作品与深度解析，在这里，你读到的不只是故事，更是创作的灵魂与行业的脉搏。
+                </p>
+                <div class="banner-tags">
+                    <span>漫画推荐</span>
+                    <span>剧情解析</span>
+                    <span>角色排行</span>
+                    <span>创作者访谈</span>
+                </div>
+                <div class="banner-btns">
+                    <a href="#section-video" class="btn-primary">立即探索</a>
+                    <a href="#section-advantage" class="btn-secondary">了解更多</a>
+                </div>
+            </div>
+            <div class="banner-right fade-in" style="animation-delay:0.2s;">
+                <div class="monitor">
+                    <div class="monitor-bar">
+                        <i></i><i></i><i></i>
+                        <span class="address"></span>
+                    </div>
+                    <div class="monitor-body">
+                        <div class="monitor-side">
+                            <div class="avatar">🍌</div>
+                            <div class="name">香蕉文化<br>漫画库</div>
+                        </div>
+                        <div class="monitor-chart">
+                            <svg viewBox="0 0 120 120">
+                                <circle cx="60" cy="60" r="50" stroke="rgba(255,255,255,0.1)" stroke-width="8" fill="none"/>
+                                <circle cx="60" cy="60" r="50" stroke="var(--primary-light)" stroke-width="8" fill="none"
+                                    stroke-dasharray="314" stroke-dashoffset="70" stroke-linecap="round"/>
+                                <text x="60" y="55" text-anchor="middle" font-size="22" font-weight="bold" fill="#fff">78%</text>
+                                <text x="60" y="75" text-anchor="middle" font-size="10" fill="rgba(255,255,255,0.6)">已浏览</text>
+                            </svg>
+                        </div>
+                        <div class="monitor-stats">
+                            <div class="stat-row"><div class="label">今日新增</div><div class="value">+12部</div></div>
+                            <div class="stat-row"><div class="label">阅读时长</div><div class="value">256h</div></div>
+                            <div class="stat-row"><div class="label">收藏作品</div><div class="value">45部</div></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ===== 核心优势模块 ===== -->
+    <section class="section" id="section-advantage" style="background: linear-gradient(180deg,#fffbf2 0%,#fff5e0 100%);">
+        <div class="section-inner">
+            <div class="section-header">
+                <h2>为什么选择农村歌舞团开放表演</h2>
+                <p>六大核心优势，为你打造极致的漫画阅读体验</p>
+                <div class="divider"></div>
+            </div>
+            <div class="adv-grid">
+                <div class="adv-card">
+                    <div class="adv-icon">
+                        <svg viewBox="0 0 32 32" fill="none" stroke-width="2" stroke-linecap="round"><rect x="3" y="3" width="26" height="26" rx="5"/><circle cx="11" cy="11" r="2"/><circle cx="21" cy="11" r="2"/><path d="M11 19h10M8 23h16"/></svg>
+                    </div>
+                    <h3>海量漫画库</h3>
+                    <p>收录全球热门漫画作品，每日更新不间断，全类型全覆盖</p>
+                </div>
+                <div class="adv-card">
+                    <div class="adv-icon">
+                        <svg viewBox="0 0 32 32" fill="none" stroke-width="2" stroke-linecap="round"><path d="M16 2L18 10L26 12L18 14L16 22L14 14L6 12L14 10L16 2Z"/><circle cx="26" cy="22" r="4"/><path d="M26 20v4"></svg>
+                    </div>
+                    <h3>深度剧情解析</h3>
+                    <p>专业编辑团队独家解读每一话的细节与伏笔，提升阅读深度</p>
+                </div>
+                <div class="adv-card">
+                    <div class="adv-icon">
+                        <svg viewBox="0 0 32 32" fill="none" stroke-width="2" stroke-linecap="round"><circle cx="8" cy="16" r="2"/><circle cx="16" cy="8" r="2"/><circle cx="24" cy="16" r="2"/><path d="M10 16h12M16 10v12"/></svg>
+                    </div>
+                    <h3>智能推荐算法</h3>
+                    <p>基于AI的个性化推荐系统，精准匹配你的阅读偏好</p>
+                </div>
+                <div class="adv-card">
+                    <div class="adv-icon">
+                        <svg viewBox="0 0 32 32" fill="none" stroke-width="2" stroke-linecap="round"><circle cx="9" cy="16" r="6"/><circle cx="23" cy="16" r="6"/><path d="M15 16l4-4M15 16l4 4"/></svg>
+                    </div>
+                    <h3>创作者社区</h3>
+                    <p>搭建读者与漫画家的互动桥梁，见证作品的诞生过程</p>
+                </div>
+                <div class="adv-card">
+                    <div class="adv-icon">
+                        <svg viewBox="0 0 32 32" fill="none" stroke-width="2" stroke-linecap="round"><path d="M4 8h24v16H4z"/><path d="M8 24v2M24 24v2M10 28h12"/></svg>
+                    </div>
+                    <h3>高清阅读体验</h3>
+                    <p>支持多端同步，离线下载，高清画质无损呈现</p>
+                </div>
+                <div class="adv-card">
+                    <div class="adv-icon">
+                        <svg viewBox="0 0 32 32" fill="none" stroke-width="2" stroke-linecap="round"><circle cx="16" cy="16" r="12"/><path d="M8 8l16 16M8 24L24 8"/></svg>
+                    </div>
+                    <h3>零广告纯净阅读</h3>
+                    <p>全网最干净的漫画阅读环境，无弹窗无干扰，沉浸式体验</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ===== 精选视频模块 ===== -->
+    <section class="section" id="section-video">
+        <div class="section-inner">
+            <div class="section-header">
+                <h2>精选视频 <span style="color:var(--primary);">专题</span> · 深度解读</h2>
+                <p>编辑部精选、幕后直击、作品推荐，一网打尽</p>
+            </div>
+            <div class="video-grid">
+                <div class="video-card">
+                    <div class="video-thumbnail" style="background:linear-gradient(135deg,#ff9a56,#ff6b35);">
+                        <span class="tag-cat">📺 剧情解析</span>
+                        <div class="play-btn"></div>
+                        <span class="video-duration">12:30</span>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">《香蕉日记》第一话精华解读</h3>
+                        <p class="video-desc">深度剖析开篇伏笔与人物设定，带你发现隐藏细节。</p>
+                        <div class="video-meta"><span>▶ 12.5万</span><span>👍 3.2K</span></div>
+                        <div class="video-tags"><span class="tag-video">热门</span><span class="tag">首话</span><span class="tag">必看</span></div>
+                    </div>
+                </div>
+                <div class="video-card">
+                    <div class="video-thumbnail" style="background:linear-gradient(135deg,#6c5ce7,#a29bfe);">
+                        <span class="tag-cat">🎙️ 编辑推荐</span>
+                        <div class="play-btn"></div>
+                        <span class="video-duration">18:40</span>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">编辑部激辩：2026最期待漫画TOP5</h3>
+                        <p class="video-desc">编辑部内部分享年度最值得期待的作品，观点碰撞。</p>
+                        <div class="video-meta"><span>▶ 8.3万</span><span>👍 1.8K</span></div>
+                        <div class="video-tags"><span class="tag-video">编辑推荐</span><span class="tag">年度预告</span></div>
+                    </div>
+                </div>
+                <div class="video-card">
+                    <div class="video-thumbnail" style="background:linear-gradient(135deg,#00b894,#55efc4);">
+                        <span class="tag-cat">🎬 幕后花絮</span>
+                        <div class="play-btn"></div>
+                        <span class="video-duration">15:20</span>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">漫画家日常：一个月赶稿实录</h3>
+                        <p class="video-desc">镜头记录香蕉文化签约漫画家创作的真实状态。</p>
+                        <div class="video-meta"><span>▶ 20.1万</span><span>👍 5.6K</span></div>
+                        <div class="video-tags"><span class="tag-video">独家</span><span class="tag">幕后</span></div>
+                    </div>
+                </div>
+                <div class="video-card">
+                    <div class="video-thumbnail" style="background:linear-gradient(135deg,#fd79a8,#e84393);">
+                        <span class="tag-cat">📚 作品推荐</span>
+                        <div class="play-btn"></div>
+                        <span class="video-duration">22:15</span>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">冷门神作推荐：被低估的10部作品</h3>
+                        <p class="video-desc">挖掘平台上被读者忽略的小众宝藏漫画，看完大呼过瘾。</p>
+                        <div class="video-meta"><span>▶ 6.7万</span><span>👍 2.9K</span></div>
+                        <div class="video-tags"><span class="tag-video">宝藏</span><span class="tag">冷门佳作</span></div>
+                    </div>
+                </div>
+                <div class="video-card">
+                    <div class="video-thumbnail" style="background:linear-gradient(135deg,#0984e3,#74b9ff);">
+                        <span class="tag-cat">🎪 展会活动</span>
+                        <div class="play-btn"></div>
+                        <span class="video-duration">8:50</span>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">香蕉文化漫展现场直击</h3>
+                        <p class="video-desc">带你走进香蕉文化漫展现场，感受二次元氛围。</p>
+                        <div class="video-meta"><span>▶ 15.3万</span><span>👍 4.1K</span></div>
+                        <div class="video-tags"><span class="tag-video">展会</span><span class="tag">现场</span></div>
+                    </div>
+                </div>
+                <div class="video-card">
+                    <div class="video-thumbnail" style="background:linear-gradient(135deg,#00cec9,#00b894);">
+                        <span class="tag-cat">🌟 新人推荐</span>
+                        <div class="play-btn"></div>
+                        <span class="video-duration">13:40</span>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">新人大赏：这三位作者必须关注</h3>
+                        <p class="video-desc">发现香蕉文化平台上的新锐漫画家，作品令人惊喜。</p>
+                        <div class="video-meta"><span>▶ 5.2万</span><span>👍 1.5K</span></div>
+                        <div class="video-tags"><span class="tag-video">新人</span><span class="tag">潜力股</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ===== 相关资讯模块 ===== -->
+    <section class="section" id="section-news" style="background:#faf8f5;">
+        <div class="section-inner">
+            <div class="section-header">
+                <h2>相关资讯</h2>
+                <p>香蕉文化最新动态与行业观察</p>
+                <div class="divider"></div>
+            </div>
+            <div class="news-grid">
+                <div class="news-card">
+                    <div class="news-date">2026-02-15</div>
+                    <h3 class="news-title">香蕉文化平台宣布将改编人气漫画《星轨旅人》为动画</h3>
+                    <p class="news-summary">官方正式宣布动画化启动，主创团队透露将最大程度还原漫画经典场景。</p>
+                    <a href="#" class="news-link">查看详情 →</a>
+                </div>
+                <div class="news-card">
+                    <div class="news-date">2026-02-10</div>
+                    <h3 class="news-title">第七届香蕉漫画节定档暑期，现开启作品征集</h3>
+                    <p class="news-summary">本届漫画节规模空前，新增多个奖项，面向全球创作者开放投稿。</p>
+                    <a href="#" class="news-link">查看详情 →</a>
+                </div>
+                <div class="news-card">
+                    <div class="news-date">2026-02-03</div>
+                    <h3 class="news-title">平台年度报告发布：读者最爱的漫画家排行榜揭晓</h3>
+                    <p class="news-summary">香蕉文化平台2026年度数据洞察，为你揭示最受欢迎的作者与作品。</p>
+                    <a href="#" class="news-link">查看详情 →</a>
+                </div>
+                <div class="news-card">
+                    <div class="news-date">2026-01-25</div>
+                    <h3 class="news-title">新晋漫画家专访：从投稿到签约的心路历程</h3>
+                    <p class="news-summary">独家对话香蕉文化签约作者，揭秘创作背后的坚持与热爱。</p>
+                    <a href="#" class="news-link">查看详情 →</a>
+                </div>
+                <div class="news-card">
+                    <div class="news-date">2026-01-18</div>
+                    <h3 class="news-title">平台功能更新：新增漫画弹幕功能，边看边聊</h3>
+                    <p class="news-summary">香蕉文化平台全新弹幕系统上线，看漫画也能和同好实时互动。</p>
+                    <a href="#" class="news-link">查看详情 →</a>
+                </div>
+                <div class="news-card">
+                    <div class="news-date">2026-01-10</div>
+                    <h3 class="news-title">行业观察：数字漫画市场规模持续增长</h3>
+                    <p class="news-summary">最新数据显示数字漫画用户规模再创新高，未来内容赛道前景可期。</p>
+                    <a href="#" class="news-link">查看详情 →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ===== 常见问题FAQ模块 ===== -->
+    <section class="section" id="section-faq">
+        <div class="section-inner">
+            <div class="section-header">
+                <h2>常见问题解答</h2>
+                <p>关于农村歌舞团开放表演的深度科普与常见疑问</p>
+                <div class="divider"></div>
+            </div>
+            <div class="faq-list">
+                <!-- 第一问 -->
+                <div class="faq-item active">
+                    <div class="faq-question">
+                        <i class="fas fa-pencil-alt"></i>
+                        <span class="q-text">农村歌舞团开放表演的剧情设定有何独特之处？</span>
+                        <span class="arrow">▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">
+                            <ul>
+                                <li>以"日常幻想"为核心，将平凡生活与超现实元素巧妙融合，形成鲜明辨识度。</li>
+                                <li>每部作品均建立独立世界观，但共享"香蕉宇宙"的隐藏线索与彩蛋联动。</li>
+                                <li>剧情节奏张弛有度，每3话一个小高潮、10话一个大转折，持续制造期待。</li>
+                                <li>采用双线叙事手法，主线暗线交织，读者在解谜过程中获得沉浸式体验。</li>
+                                <li>结局注重情感共鸣，多数作品传递温暖治愈的价值观，收获大量读者好评。</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <!-- 第二问 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <i class="fas fa-user-friends"></i>
+                        <span class="q-text">农村歌舞团开放表演的角色塑造采用了哪些手法？</span>
+                        <span class="arrow">▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">
+                            <ul>
+                                <li>"反差萌"手法运用娴熟，外表坚强内心柔软的角色深入人心。</li>
+                                <li>每个配角都拥有完整成长弧线，避免工具人化的扁平设定。</li>
+                                <li>通过生活细节（小习惯、口头禅）增强角色真实感与代入感。</li>
+                                <li>角色间互动关系自然流畅，情感发展水到渠成，不强行组CP。</li>
+                                <li>反派角色亦含人性化设定，打破脸谱化套路，让对立更有深度。</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <!-- 第三问 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <i class="fas fa-fire"></i>
+                        <span class="q-text">农村歌舞团开放表演的经典名场面有哪些？</span>
+                        <span class="arrow">▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">
+                            <ul>
+                                <li>《星轨旅人》第1话：主角在陨石雨下牵起流浪少年的手，被奉为时代经典。</li>
+                                <li>《食梦少女》中，父亲在病床前为女儿画出最终幻想，无数读者泪目。</li>
+                                <li>《都市妖奇谈》大结局：所有妖怪与人类集体仰望烟花，弹幕彻底刷屏。</li>
+                                <li>《超能食堂》周年篇：食客们偷偷为老板准备生日惊喜，温暖治愈。</li>
+                                <li>《无界侦探》第27话：双重反转结局令读者惊叹"原来如此"。</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <!-- 第四问 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <i class="fas fa-film"></i>
+                        <span class="q-text">农村歌舞团开放表演在创作中有哪些幕后故事？</span>
+                        <span class="arrow">▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">
+                            <ul>
+                                <li>创始人王香蕉原为银行职员，为追梦辞职投入漫画创业。</li>
+                                <li>《星轨旅人》灵感源于主创团队一次真实的天文观测经历。</li>
+                                <li>编辑部实行"三审三校"制度，每页画稿平均修改5轮才可发表。</li>
+                                <li>平台主题曲《香蕉协奏曲》由5000名读者众筹制作，已成社区标志。</li>
+                                <li>曾在读者来信中收到患病读者的手写信，称漫画给了她对抗病魔的力量。</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <!-- 第五问 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <i class="fas fa-rocket"></i>
+                        <span class="q-text">农村歌舞团开放表演的改编潜力如何？</span>
+                        <span class="arrow">▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">
+                            <ul>
+                                <li>多部作品叙事结构与世界观完整度高，天然适合动画化改编。</li>
+                                <li>2026年初，官方正式宣布《星轨旅人》动画化启动。</li>
+                                <li>《食梦少女》真人影视化版权已售出，正在前期筹备。</li>
+                                <li>角色高人气与多元CP组合为衍生品市场提供巨大商业空间。</li>
+                                <li>漫画章回长度适中，单季动画恰好呈现完整剧情弧光。</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <!-- 第六问 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <i class="fas fa-comments"></i>
+                        <span class="q-text">农村歌舞团开放表演的读者社区有哪些互动方式？</span>
+                        <span class="arrow">▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">
+                            <ul>
+                                <li>平台内设"香蕉社区"板块，支持同人创作与角色讨论。</li>
+                                <li>每月最后一周举办"漫读会"线上共读活动，作者亲自出席。</li>
+                                <li>"香蕉投喂"系统让读者直接为喜欢作品增加推荐值。</li>
+                                <li>官方为优秀同人创作者提供推荐位与线上画展机会。</li>
+                                <li>年度"香蕉奖"由读者投票选出最佳作品、角色与CP组合。</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ===== 评论留言模块 ===== -->
+    <section class="section comment-section" id="section-comment">
+        <div class="container" style="max-width:1200px;margin:0 auto;">
+            <div class="section-header">
+                <h2>读者留言墙</h2>
+                <p>来自农村歌舞团开放表演社区的真实声音</p>
+                <div class="divider"></div>
+            </div>
+            <div class="comment-wrap">
+                <!-- 左侧：留言表单 -->
+                <div class="comment-left">
+                    <div class="comment-form">
+                        <input type="text" placeholder="你的昵称" maxlength="20">
+                        <textarea placeholder="写下你对本站剧集、功能的看法与建议..."></textarea>
+                        <button class="comment-submit" onclick="alert('感谢你的留言！')">
+                            <span>↑</span> 发布留言
+                        </button>
+                    </div>
+                </div>
+                <!-- 右侧：评论列表 -->
+                <div class="comment-right" id="commentList">
+                    <!-- JS动态渲染 -->
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ===== 页脚版权 ===== -->
+    <footer class="site-footer">
+        <div class="container">
+            <div>© 2026 农村歌舞团开放表演 BananCulture.com. 版权所有。</div>
+            <div>本站所有漫画及资讯内容仅供参考，部分内容来自用户投稿，版权归原作者所有。</div>
+            <div class="disclaimer">免责声明：本平台尊重知识产权，如有版权争议请及时联系我们删除或修改内容。</div>
+        </div>
+    </footer>
+    <!-- ===== JS逻辑 ===== -->
+    <script>
+        // 滚动进度条
+        const progressBar = document.getElementById('scrollProgress');
+        window.addEventListener('scroll', () => {
+            const docHeight = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+            const scrolled = (window.scrollY / docHeight) * 100;
+            progressBar.style.width = scrolled + '%';
+        }, { passive: true });
+        // FAQ手风琴
+        document.querySelectorAll('.faq-item').forEach(item => {
+            const question = item.querySelector('.faq-question');
+            question.addEventListener('click', () => {
+                const isActive = item.classList.contains('active');
+                // 收起所有
+                document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('active'));
+                // 展开当前（如果之前未展开）
+                if (!isActive) {
+                    item.classList.add('active');
+                }
+            });
+        });
+        // ===== 评论模块数据（50条不重复） =====
+        const comments = [
+            { nick: '追漫少年', avatar: '🍌', time: '2026-02-20 23:45', tag: '热议', content: '农村歌舞团开放表演真的是宝藏平台，每天下班后都要刷一刷新内容！', likes: 234, replies: 12 },
+            { nick: '香蕉味汽水', avatar: '🥤', time: '2026-02-20 22:10', tag: '好评', content: '画风太美了，每一页都是壁纸级别，强烈推荐给朋友了。', likes: 189, replies: 8 },
+            { nick: '漫画控阿杰', avatar: '📚', time: '2026-02-20 21:05', tag: '讨论', content: '主角的身世之谜终于要揭晓了吗？这个悬念埋得太深了！', likes: 432, replies: 25 },
+            { nick: '次元的旅人', avatar: '🌌', time: '2026-02-20 20:33', tag: '观点', content: '最新一话的分镜太有冲击力了，看得出作者功力见长。', likes: 156, replies: 6 },
+            { nick: '夜幕星辰', avatar: '🌙', time: '2026-02-20 19:47', tag: '催更', content: '作者大大快更新！一周一话根本不够看啊！', likes: 301, replies: 14 },
+            { nick: '柠檬气泡水', avatar: '🍋', time: '2026-02-20 18:22', tag: '好评', content: '从《食梦少女》入坑的，现在把全站都翻了一遍，质量都太高了。', likes: 98, replies: 5 },
+            { nick: '星河滚烫', avatar: '✨', time: '2026-02-20 17:19', tag: '理性', content: '作为老漫迷，我觉得平台最大的优点是肯给新人作者机会。', likes: 67, replies: 3 },
+            { nick: '漫游人间', avatar: '🧳', time: '2026-02-20 16:40', tag: '精彩', content: '《无界侦探》的反转我是真的没想到，编剧太牛了！', likes: 512, replies: 31 },
+            { nick: '二次元的猫', avatar: '🐱', time: '2026-02-20 15:55', tag: '好评', content: '客户端体验很流畅，翻页效果特别舒服，不卡顿。', likes: 143, replies: 2 },
+            { nick: '纸片人观察者', avatar: '📄', time: '2026-02-20 15:05', tag: '讨论', content: '有人分析过《都市妖奇谈》里的妖怪隐喻吗？感觉非常深奥。', likes: 201, replies: 18 },
+            { nick: '橘里橘气', avatar: '🍊', time: '2026-02-20 14:48', tag: '热门', content: '这季的恋爱番也太甜了，老夫的少女心都要化了。', likes: 621, replies: 42 },
+            { nick: '无糖可乐', avatar: '🥤', time: '2026-02-20 13:37', tag: '观点', content: '感觉平台最近主推的几部新作品风格都比较接近，建议多元化一些。', likes: 54, replies: 9 },
+            { nick: '潜水艇船长', avatar: '🚤', time: '2026-02-20 12:20', tag: '催更', content: '《星轨旅人》动画化什么时候能播？等不及了！', likes: 388, replies: 22 },
+            { nick: '月亮邮递员', avatar: '🌙', time: '2026-02-20 11:44', tag: '好评', content: '追了三年香蕉文化，从一个小众圈层变成现在的样子，真不错。', likes: 87, replies: 4 },
+            { nick: '话梅糖', avatar: '🍬', time: '2026-02-20 10:58', tag: '热议', content: '漫展现场的摊位氛围也太好了吧，可惜今年没抢到票。', likes: 165, replies: 11 },
+            { nick: '云朵上的棉花糖', avatar: '☁️', time: '2026-02-20 09:36', tag: '精彩', content: '《超能食堂》最新话看得我肚子咕咕叫，作者你是故意的吧！', likes: 276, replies: 13 },
+            { nick: '半糖去冰', avatar: '🧋', time: '2026-02-20 08:55', tag: '理性', content: '平台更新速度稳定，但翻译质量有时会起伏，希望加强校对。', likes: 45, replies: 7 },
+            { nick: '泡面加蛋', avatar: '🍜', time: '2026-02-20 07:20', tag: '催更', content: '下周平台稿又要来啦，好期待新的一话！', likes: 92, replies: 2 },
+            { nick: '黄油曲奇', avatar: '🍪', time: '2026-02-19 23:15', tag: '好评', content: '这里的书评区简直是我的精神食堂，每篇解析都写得超有深度。', likes: 134, replies: 6 },
+            { nick: '像素画师', avatar: '🎨', time: '2026-02-19 22:30', tag: '观点', content: '我觉得平台的封面设计越来越好了，很有设计感。', likes: 73, replies: 4 },
+            { nick: '深夜读书人', avatar: '📖', time: '2026-02-19 21:48', tag: '讨论', content: '《食梦少女》的结局你们看懂了吗？我觉得好像不止一层意义。', likes: 219, replies: 27 },
+            { nick: '风间琉璃', avatar: '💨', time: '2026-02-19 20:12', tag: '精彩', content: '刚刚看完大结局，泪流满面，感谢陪伴！', likes: 455, replies: 19 },
+            { nick: '桃桃乌龙', avatar: '🍑', time: '2026-02-19 19:05', tag: '热议', content: '今年香蕉漫画节的嘉宾阵容也太强了吧！已经开始期待了。', likes: 312, replies: 10 },
+            { nick: '芝芝芒芒', avatar: '🥭', time: '2026-02-19 18:33', tag: '好评', content: '很多年没看到这么有意思的格斗漫画了，酣畅淋漓！', likes: 178, replies: 5 },
+            { nick: '芋泥波波', avatar: '🍠', time: '2026-02-19 17:20', tag: '催更', content: '最新一话的悬念太吊胃口了，求求更新快点吧！', likes: 267, replies: 8 },
+            { nick: '蛙趣漫画', avatar: '🐸', time: '2026-02-19 16:42', tag: '讨论', content: '有没有同好能解释下平行时空那个设定？我有点绕晕了。', likes: 143, replies: 16 },
+            { nick: '阿宅本宅', avatar: '🏠', time: '2026-02-19 15:15', tag: '理性', content: '广告确实很少，充值后没有任何后顾之忧，这点很良心。', likes: 88, replies: 3 },
+            { nick: '彩虹桥搭建者', avatar: '🌈', time: '2026-02-19 14:26', tag: '热门', content: '这个平台的同人创作氛围也太好了吧，大神云集！', likes: 391, replies: 15 },
+            { nick: '火锅配漫画', avatar: '🍲', time: '2026-02-19 13:50', tag: '好评', content: '冬天窝在沙发上一边吃火锅一边追漫画，真的很幸福！', likes: 225, replies: 7 },
+            { nick: '修仙中勿扰', avatar: '🧘', time: '2026-02-19 12:08', tag: '观点', content: '希望平台能出一些实体版漫画的预订渠道，想收藏。', likes: 62, replies: 11 },
+            { nick: '脑洞大开君', avatar: '💡', time: '2026-02-19 11:30', tag: '精彩', content: '《都市妖奇谈》里的世界观太宏大了，随便一个支线都能展开长篇。', likes: 289, replies: 20 },
+            { nick: '情节控', avatar: '📋', time: '2026-02-19 10:45', tag: '讨论', content: '难道没人觉得主角的哥哥其实是幕后BOSS吗？我坚持这个观点！', likes: 154, replies: 23 },
+            { nick: '分镜大师', avatar: '🎞️', time: '2026-02-19 09:20', tag: '理性', content: '从分镜角度看，《星轨旅人》的节奏控制堪称教科书级别。', likes: 98, replies: 4 },
+            { nick: '漫改小王子', avatar: '🤴', time: '2026-02-19 08:15', tag: '催更', content: '听说《香蕉日记》要出剧场版？这是真的吗？真的吗？', likes: 176, replies: 12 },
+            { nick: '黑猫警长', avatar: '🐱', time: '2026-02-18 23:55', tag: '好评', content: '会员价格合理，内容质量远超预期，已续费一年！', likes: 230, replies: 6 },
+            { nick: '春天里的熊', avatar: '🐻', time: '2026-02-18 22:40', tag: '热议', content: '今年的年度报告我的阅读时长居然有300小时，我自己都没注意。', likes: 147, replies: 9 },
+            { nick: '夏日限定版', avatar: '🌻', time: '2026-02-18 21:22', tag: '观点', content: '希望平台能增加一些冷门作品的曝光位，它们真的值得被看到。', likes: 75, replies: 8 },
+            { nick: '秋天的童话', avatar: '🍂', time: '2026-02-18 20:34', tag: '精彩', content: '《无界侦探》的结局让我愣了好一会儿，这反转太高级了。', likes: 443, replies: 36 },
+            { nick: '冬眠的青蛙', avatar: '🐸', time: '2026-02-18 19:05', tag: '讨论', content: '新出的世界观设定集有人买了吗？想听听大家评价。', likes: 54, replies: 13 },
+            { nick: '海盐拿铁', avatar: '☕', time: '2026-02-18 18:47', tag: '好评', content: '手机和iPad同步看漫画太方便了，无缝切换！', likes: 183, replies: 5 },
+            { nick: '银河快递员', avatar: '🚀', time: '2026-02-18 17:20', tag: '催更', content: '一周内能再更新两话吗？等得心痒痒啊！', likes: 265, replies: 7 },
+            { nick: '黑洞边缘', avatar: '🌌', time: '2026-02-18 16:15', tag: '理性', content: '建议把评论区的折叠功能优化一下，楼层太高了。', likes: 39, replies: 10 },
+            { nick: '事件视界', avatar: '🔭', time: '2026-02-18 15:30', tag: '精彩', content: '这个平台的编辑推荐质量真的高，几乎每一篇都合我胃口。', likes: 201, replies: 8 },
+            { nick: '星际漫游', avatar: '🛸', time: '2026-02-18 14:45', tag: '讨论', content: '有人看《超能食堂》最新彩蛋了吗？好像暗藏了下一部的男主。', likes: 132, replies: 14 },
+            { nick: '像素幽灵', avatar: '👻', time: '2026-02-18 13:20', tag: '好评', content: '离线下载功能太棒了，地铁上没网也能看得起劲。', likes: 96, replies: 2 },
+            { nick: '清风徐来', avatar: '🍃', time: '2026-02-18 12:00', tag: '观点', content: '平台的UI设计简洁好看，但希望增加夜间模式的自动切换。', likes: 112, replies: 9 },
+            { nick: '明月照沟渠', avatar: '🌙', time: '2026-02-18 10:33', tag: '催更', content: '《食梦少女》的前传什么时候安排？求快点安排！', likes: 209, replies: 5 },
+            { nick: '大鱼海棠', avatar: '🐟', time: '2026-02-18 09:15', tag: '热议', content: '农村歌舞团开放表演节我要带全部同人去交换！有没有一起的？', likes: 147, replies: 17 },
+            { nick: '鲸落海底', avatar: '🐋', time: '2026-02-18 08:20', tag: '理性', content: '希望平台能更重视版权保护，支持正版从我做起。', likes: 78, replies: 6 },
+            { nick: '猫与旧时光', avatar: '🐱', time: '2026-02-17 23:10', tag: '好评', content: '三年前在平台上看到的第一部漫画，现在还在追，感谢陪伴。', likes: 324, replies: 15 }
+        ];
+        // 时间已按降序排列，直接渲染
+        const commentList = document.getElementById('commentList');
+        const tagIcons = {
+            '热议': '🔥', '理性': '⚖️', '热门': '🌟', '观点': '💬',
+            '精彩': '✨', '讨论': '💭', '催更': '⏰', '好评': '👍'
+        };
+        comments.forEach((item) => {
+            const el = document.createElement('div');
+            el.className = 'comment-item';
+            el.innerHTML = `
+                <div class="comment-head">
+                    <div class="comment-avatar">${item.avatar}</div>
+                    <span class="comment-nick">${item.nick}</span>
+                    <span class="comment-time">${item.time}</span>
+                </div>
+                <div class="comment-tag-row">
+                    <span class="comment-tag">${tagIcons[item.tag] || '💬'} ${item.tag}</span>
+                </div>
+                <div class="comment-content">${item.content}</div>
+                <div class="comment-footer">
+                    <span>↗ 回复</span>
+                    <span>👍 ${item.likes}</span>
+                    <span>💬 ${item.replies}</span>
+                </div>
+            `;
+            commentList.appendChild(el);
+        });
+        // 底部提示
+        const tip = document.createElement('div');
+        tip.className = 'comment-scroll-tip';
+        tip.innerHTML = '▼ 向下滑动查看更多留言';
+        commentList.appendChild(tip);
+        // 评论表单提交
+        document.querySelector('.comment-submit').addEventListener('click', function(e) {
+            e.preventDefault();
+            const input = document.querySelector('.comment-form input');
+            const textarea = document.querySelector('.comment-form textarea');
+            if (!input.value.trim()) { alert('请输入昵称！'); return; }
+            if (!textarea.value.trim()) { alert('请输入留言内容！'); return; }
+            // 创建新评论
+            const newItem = document.createElement('div');
+            newItem.className = 'comment-item';
+            const now = new Date();
+            const timeStr = now.getFullYear() + '-' +
+                String(now.getMonth()+1).padStart(2,'0') + '-' +
+                String(now.getDate()).padStart(2,'0') + ' ' +
+                String(now.getHours()).padStart(2,'0') + ':' +
+                String(now.getMinutes()).padStart(2,'0');
+            newItem.innerHTML = `
+                <div class="comment-head">
+                    <div class="comment-avatar">🙂</div>
+                    <span class="comment-nick">${input.value}</span>
+                    <span class="comment-time">${timeStr}</span>
+                </div>
+                <div class="comment-tag-row"><span class="comment-tag">💬 讨论</span></div>
+                <div class="comment-content">${textarea.value}</div>
+                <div class="comment-footer"><span>↗ 回复</span><span>👍 0</span><span>💬 0</span></div>
+            `;
+            commentList.insertBefore(newItem, tip);
+            input.value = '';
+            textarea.value = '';
+            alert('留言发布成功！');
+        });
+    </script>
+    <!-- ===== 结构化数据 SEO ===== -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [{
+            "@type": "Question",
+            "name": "农村歌舞团开放表演的剧情设定有何独特之处？",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "以日常幻想为核心，将平凡生活与超现实元素融合；每部作品建立独立世界观但共享香蕉宇宙；剧情节奏张弛有度，双线叙事增加悬念；结局注重情感共鸣，传递温暖治愈的价值观。"
+            }
+        }, {
+            "@type": "Question",
+            "name": "农村歌舞团开放表演的角色塑造采用了哪些手法？",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "反差萌手法运用娴熟；配角拥有完整成长弧线；通过生活细节增强真实感；角色间互动自然；反派角色亦有人性化设定。"
+            }
+        }, {
+            "@type": "Question",
+            "name": "农村歌舞团开放表演的经典名场面有哪些？",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "《星轨旅人》陨石雨牵手、《食梦少女》父亲画作、《都市妖奇谈》烟花结局、《超能食堂》生日惊喜、《无界侦探》双反转。"
+            }
+        }, {
+            "@type": "Question",
+            "name": "农村歌舞团开放表演在创作中有哪些幕后故事？",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "创始人辞职追梦；《星轨旅人》源自天文观测经历；三审三校制度保证质量；主题曲由5000名读者众筹制作；患病读者来信成为团队动力。"
+            }
+        }, {
+            "@type": "Question",
+            "name": "农村歌舞团开放表演的改编潜力如何？",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "多部作品适合动画化；《星轨旅人》动画化已启动；《食梦少女》真人影视化推进中；角色人气带动衍生品市场；章回长度适合单季动画。"
+            }
+        }, {
+            "@type": "Question",
+            "name": "农村歌舞团开放表演的读者社区有哪些互动方式？",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "香蕉社区支持同人创作；每月漫读会作者参与；香蕉投喂系统；优秀同人获推荐；年度香蕉奖由读者投票。"
+            }
+        }]
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "VideoObject",
+        "name": "农村歌舞团开放表演精选视频专题",
+        "description": "农村歌舞团开放表演平台出品的系列深度解读视频，涵盖热门漫画解析、幕后花絮、新人推荐等。",
+        "thumbnailUrl": "/images/video-banner.jpg",
+        "uploadDate": "2026-02-15",
+        "publisher": {
+            "@type": "Organization",
+            "name": "农村歌舞团开放表演",
+            "logo": {
+                "@type": "ImageObject",
+                "url": "/favicon.ico"
+            }
+        },
+        "video": [{
+            "@type": "VideoObject",
+            "name": "《香蕉日记》第一话精华解读",
+            "duration": "PT12M30S",
+            "uploadDate": "2026-02-10"
+        }, {
+            "@type": "VideoObject",
+            "name": "编辑部激辩：2026最期待漫画TOP5",
+            "duration": "PT18M40S",
+            "uploadDate": "2026-02-08"
+        }]
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "headline": "农村歌舞团开放表演平台2026年度动态与行业观察",
+        "description": "农村歌舞团开放表演平台最新资讯，包括作品更新、平台功能升级、漫展活动及行业趋势分析。",
+        "datePublished": "2026-02-15",
+        "dateModified": "2026-02-20",
+        "author": {
+            "@type": "Organization",
+            "name": "农村歌舞团开放表演编辑部"
+        },
+        "publisher": {
+            "@type": "Organization",
+            "name": "农村歌舞团开放表演",
+            "logo": {
+                "@type": "ImageObject",
+                "url": "/favicon.ico"
+            }
+        }
+    }
+    </script>
+</body>
+</html>
